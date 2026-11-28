@@ -3,7 +3,7 @@ layout: archive
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
-description: 'Courses taught by Zafar Saeed at bachelor''s, master''s and PhD level in Pakistan, Australia and Italy, including AI, NLP, big data analytics and social network analysis.'
+description: 'Courses taught by Zafar Saeed at bachelor, master and PhD level in Pakistan, Australia and Italy: AI, NLP, big data and social network analysis.'
 ---
 
 Courses taught at bachelor's, master's, and doctoral level at universities in Pakistan, Australia, and Italy.

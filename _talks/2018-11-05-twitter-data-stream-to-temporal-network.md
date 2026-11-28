@@ -8,7 +8,7 @@ venue: 'Department of Computer Science, Quaid-i-Azam University'
 date: 2018-11-05
 dates: '5 November 2018'
 location: 'Islamabad, Pakistan'
-description: 'Research Seminar by Zafar Saeed: “Twitter Data Stream to Temporal Network”, Department of Computer Science, Quaid-i-Azam University, Islamabad, Pakistan (5 November 2018).'
+description: 'Research Seminar by Zafar Saeed: “Twitter Data Stream to Temporal Network”, Islamabad, Pakistan, 2018.'
 ---
 
 **Research Seminar** at Department of Computer Science, Quaid-i-Azam University, Islamabad, Pakistan (5 November 2018).
