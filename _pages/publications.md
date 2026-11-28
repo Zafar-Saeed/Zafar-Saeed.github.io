@@ -3,6 +3,7 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
+description: 'Peer-reviewed journal articles and conference papers by Zafar Saeed on event detection, social media analytics, graph embedding, NLP and human-computer interaction, with abstracts and DOIs.'
 ---
 
 {% include base_path %}

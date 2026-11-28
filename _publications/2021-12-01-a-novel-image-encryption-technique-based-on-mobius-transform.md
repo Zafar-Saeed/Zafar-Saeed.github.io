@@ -7,6 +7,14 @@ date: 2021-12-01
 venue: 'Computational Intelligence and Neuroscience'
 doi: 'https://doi.org/10.1155/2021/1912859'
 cite: 'Asif, M., Mairaj, S., Saeed, Z., Ashraf, M. U., Jambi, K., & Zulqarnain, R. M. (2021). A novel image encryption technique based on Mobius transformation. <i>Computational Intelligence and Neuroscience, 2021</i>, Article 1912859.'
+authors:
+  - 'Asif, M.'
+  - 'Mairaj, S.'
+  - 'Saeed, Z.'
+  - 'Ashraf, M. U.'
+  - 'Jambi, K.'
+  - 'Zulqarnain, R. M.'
+description: 'The nonlinear transformation concedes as S-box which is responsible for the certainty of contemporary block ciphers. Many kinds of S-boxes are planned by…'
 ---
 
 **Citation:** Asif, M., Mairaj, S., Saeed, Z., Ashraf, M. U., Jambi, K., & Zulqarnain, R. M. (2021). A novel image encryption technique based on Mobius transformation. <i>Computational Intelligence and Neuroscience, 2021</i>, Article 1912859.

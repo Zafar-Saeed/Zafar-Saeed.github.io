@@ -5,6 +5,8 @@ author_profile: true
 redirect_from: 
   - /about/
   - /about.html
+description: 'Zafar Saeed – academic and researcher in AI, data science, social computing and NLP. PhD in Computer Science (Quaid-i-Azam University); former Assistant Professor (RTD-A), University of Bari, Italy.'
+seo_title: 'Zafar Saeed – Researcher in AI, Social Computing & NLP'
 ---
 
 <div class="zs-hero">

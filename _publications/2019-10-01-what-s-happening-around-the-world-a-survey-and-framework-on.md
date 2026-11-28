@@ -7,6 +7,16 @@ date: 2019-10-01
 venue: 'Journal of Grid Computing'
 doi: 'https://doi.org/10.1007/s10723-019-09482-2'
 cite: 'Saeed, Z., Abbasi, R. A., Maqbool, O., Sadaf, A., Razzak, I., Daud, A., Aljohani, N. R., & Xu, G. (2019). What’s happening around the world? A survey and framework on event detection techniques on Twitter. <i>Journal of Grid Computing, 17</i>(2), 279–312.'
+authors:
+  - 'Saeed, Z.'
+  - 'Abbasi, R. A.'
+  - 'Maqbool, O.'
+  - 'Sadaf, A.'
+  - 'Razzak, I.'
+  - 'Daud, A.'
+  - 'Aljohani, N. R.'
+  - 'Xu, G.'
+description: 'In the last few years, Twitter has become a popular platform for sharing opinions, experiences, news, and views in real-time. Twitter presents an…'
 ---
 
 **Citation:** Saeed, Z., Abbasi, R. A., Maqbool, O., Sadaf, A., Razzak, I., Daud, A., Aljohani, N. R., & Xu, G. (2019). What’s happening around the world? A survey and framework on event detection techniques on Twitter. <i>Journal of Grid Computing, 17</i>(2), 279–312.

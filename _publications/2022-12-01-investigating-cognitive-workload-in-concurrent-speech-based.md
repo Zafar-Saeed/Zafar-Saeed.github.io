@@ -7,6 +7,11 @@ date: 2022-12-01
 venue: 'International Journal of Human-Computer Studies'
 doi: 'https://doi.org/10.1016/j.ijhcs.2021.102728'
 cite: 'Abu ul Fazal, M., Ferguson, S., & Saeed, Z. (2022). Investigating cognitive workload in concurrent speech-based information communication. <i>International Journal of Human-Computer Studies, 157</i>, Article 102728.'
+authors:
+  - 'Abu ul Fazal, M.'
+  - 'Ferguson, S.'
+  - 'Saeed, Z.'
+description: 'Users are capable of noticing, listening, and comprehending concurrent information simultaneously, but in conventional speech-based interaction methods,…'
 ---
 
 **Citation:** Abu ul Fazal, M., Ferguson, S., & Saeed, Z. (2022). Investigating cognitive workload in concurrent speech-based information communication. <i>International Journal of Human-Computer Studies, 157</i>, Article 102728.

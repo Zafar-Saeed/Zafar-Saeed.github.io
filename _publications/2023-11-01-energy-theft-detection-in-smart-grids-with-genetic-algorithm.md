@@ -7,6 +7,14 @@ date: 2023-11-01
 venue: 'Computers, Materials & Continua'
 doi: 'https://doi.org/10.32604/cmc.2023.033884'
 cite: 'Umair, M., Saeed, Z., Saeed, F., Ishtiaq, H., Zubair, M., & Abdel Hameed, H. (2023). Energy theft detection in smart grids with genetic algorithm-based feature selection. <i>Computers, Materials & Continua, 74</i>(3), 5431–5446.'
+authors:
+  - 'Umair, M.'
+  - 'Saeed, Z.'
+  - 'Saeed, F.'
+  - 'Ishtiaq, H.'
+  - 'Zubair, M.'
+  - 'Abdel Hameed, H.'
+description: 'As big data, its technologies, and application continue to advance, the Smart Grid (SG) has become one of the most successful pervasive and fixed computing…'
 ---
 
 **Citation:** Umair, M., Saeed, Z., Saeed, F., Ishtiaq, H., Zubair, M., & Abdel Hameed, H. (2023). Energy theft detection in smart grids with genetic algorithm-based feature selection. <i>Computers, Materials & Continua, 74</i>(3), 5431–5446.

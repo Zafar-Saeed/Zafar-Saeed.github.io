@@ -7,6 +7,11 @@ date: 2020-12-01
 venue: 'Advances in Information Retrieval (ECIR 2020), Lecture Notes in Computer Science'
 doi: 'https://doi.org/10.1007/978-3-030-45442-5_64'
 cite: 'Saeed, Z., Abbasi, R. A., & Razzak, I. (2020). EveSense: What can you sense from Twitter? In J. M. Jose et al. (Eds.), <i>Advances in information retrieval: ECIR 2020</i> (Lecture Notes in Computer Science, Vol. 12036, pp. 491–495). Springer.'
+authors:
+  - 'Saeed, Z.'
+  - 'Abbasi, R. A.'
+  - 'Razzak, I.'
+description: 'Social media has become a useful source for detecting real-life events. This paper presents an event detection application EveSense. It detects real-life…'
 ---
 
 **Citation:** Saeed, Z., Abbasi, R. A., & Razzak, I. (2020). EveSense: What can you sense from Twitter? In J. M. Jose et al. (Eds.), <i>Advances in information retrieval: ECIR 2020</i> (Lecture Notes in Computer Science, Vol. 12036, pp. 491–495). Springer.

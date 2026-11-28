@@ -7,6 +7,11 @@ date: 2011-09-01
 venue: '2011 7th International Conference on Emerging Technologies (ICET)'
 doi: 'https://doi.org/10.1109/ICET.2011.6048448'
 cite: 'Saeed, Z., Sadaf, A., & Muhammad, S. (2011). Activity-based correlation of documents using association rule mining. In <i>2011 7th International Conference on Emerging Technologies (ICET)</i> (pp. 1–7). IEEE.'
+authors:
+  - 'Saeed, Z.'
+  - 'Sadaf, A.'
+  - 'Muhammad, S.'
+description: 'It is a common observation nowadays that the personal information of user is difficult to manage, the material which is copied by the users to their…'
 ---
 
 **Citation:** Saeed, Z., Sadaf, A., & Muhammad, S. (2011). Activity-based correlation of documents using association rule mining. In <i>2011 7th International Conference on Emerging Technologies (ICET)</i> (pp. 1–7). IEEE.

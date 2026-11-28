@@ -7,6 +7,14 @@ date: 2023-12-01
 venue: 'World Wide Web'
 doi: 'https://doi.org/10.1007/s11280-023-01189-5'
 cite: 'Athar, S., Abbasi, R. A., Saeed, Z., Said, A., Razzak, I., & Salim, F. D. (2023). ASBiNE: Dynamic bipartite network embedding for incorporating structural and attribute information. <i>World Wide Web, 26</i>(5), 3463–3481.'
+authors:
+  - 'Athar, S.'
+  - 'Abbasi, R. A.'
+  - 'Saeed, Z.'
+  - 'Said, A.'
+  - 'Razzak, I.'
+  - 'Salim, F. D.'
+description: 'Graph representation learning (GRL) has recently gained attention and becoming popular in research community. GRL has been proven to be extremely handy for…'
 ---
 
 **Citation:** Athar, S., Abbasi, R. A., Saeed, Z., Said, A., Razzak, I., & Salim, F. D. (2023). ASBiNE: Dynamic bipartite network embedding for incorporating structural and attribute information. <i>World Wide Web, 26</i>(5), 3463–3481.

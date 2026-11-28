@@ -7,6 +7,15 @@ date: 2025-12-01
 venue: 'End-User Development (IS-EUD 2025), Lecture Notes in Computer Science'
 doi: 'https://doi.org/10.1007/978-3-031-95452-8_21'
 cite: 'Aunsa, A. D. H., Barletta, V. S., Buono, P., Faisal, C. M. N., Piccinno, A., Saeed, Z., & Provenzano, L. (2025). Defining classes and semantic relationships from user scenarios through a heuristic approach. In <i>End-User Development</i> (Lecture Notes in Computer Science, Vol. 15713, pp. 331–343). Springer, Cham.'
+authors:
+  - 'Aunsa, A. D. H.'
+  - 'Barletta, V. S.'
+  - 'Buono, P.'
+  - 'Faisal, C. M. N.'
+  - 'Piccinno, A.'
+  - 'Saeed, Z.'
+  - 'Provenzano, L.'
+description: 'End-User Development includes approaches, tools, techniques, and environments that empower end users or non-programmers to create and customize software…'
 ---
 
 **Citation:** Aunsa, A. D. H., Barletta, V. S., Buono, P., Faisal, C. M. N., Piccinno, A., Saeed, Z., & Provenzano, L. (2025). Defining classes and semantic relationships from user scenarios through a heuristic approach. In <i>End-User Development</i> (Lecture Notes in Computer Science, Vol. 15713, pp. 331–343). Springer, Cham.

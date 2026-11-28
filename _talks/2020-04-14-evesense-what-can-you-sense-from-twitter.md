@@ -8,6 +8,7 @@ venue: '42nd European Conference on Information Retrieval (ECIR 2020)'
 date: 2020-04-14
 dates: '14–17 April 2020'
 location: 'Lisbon, Portugal'
+description: 'Conference Talk by Zafar Saeed: “EveSense: What can you sense from Twitter?”, 42nd European Conference on Information Retrieval (ECIR 2020), Lisbon, Portugal (14–17 April 2020).'
 ---
 
 **Conference Talk** at 42nd European Conference on Information Retrieval (ECIR 2020), Lisbon, Portugal (14–17 April 2020).

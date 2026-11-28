@@ -7,6 +7,12 @@ date: 2019-11-01
 venue: 'IEEE Computational Intelligence Magazine'
 doi: 'https://doi.org/10.1109/MCI.2019.2919395'
 cite: 'Saeed, Z., Abbasi, R. A., Razzak, M. I., & Xu, G. (2019). Event detection in Twitter stream using weighted dynamic heartbeat graph approach. <i>IEEE Computational Intelligence Magazine, 14</i>(3), 29–38.'
+authors:
+  - 'Saeed, Z.'
+  - 'Abbasi, R. A.'
+  - 'Razzak, M. I.'
+  - 'Xu, G.'
+description: 'Tweets about everyday events are published on Twitter. Detecting such events is a challenging task due to the diverse and noisy contents of Twitter. In this…'
 ---
 
 **Citation:** Saeed, Z., Abbasi, R. A., Razzak, M. I., & Xu, G. (2019). Event detection in Twitter stream using weighted dynamic heartbeat graph approach. <i>IEEE Computational Intelligence Magazine, 14</i>(3), 29–38.

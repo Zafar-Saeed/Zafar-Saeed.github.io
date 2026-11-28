@@ -7,6 +7,12 @@ date: 2026-12-01
 venue: 'Behaviour & Information Technology'
 doi: 'https://doi.org/10.1080/0144929X.2026.2671392'
 cite: 'Saeed, Z., Faisal, C. M. N., Aunsa, H., & Iqbal, M. Z. (2026). Enhancing online reading experiences for scientific documents: A study on layout usability. <i>Behaviour & Information Technology</i>. Advance online publication.'
+authors:
+  - 'Saeed, Z.'
+  - 'Faisal, C. M. N.'
+  - 'Aunsa, H.'
+  - 'Iqbal, M. Z.'
+description: 'Scholars need to keep up with an exponentially increasing flood of scientific papers. As a result, users'' reading behaviour is rapidly evolving, making it…'
 ---
 
 **Citation:** Saeed, Z., Faisal, C. M. N., Aunsa, H., & Iqbal, M. Z. (2026). Enhancing online reading experiences for scientific documents: A study on layout usability. <i>Behaviour & Information Technology</i>. Advance online publication.

@@ -7,6 +7,13 @@ date: 2024-12-01
 venue: 'Artificial Intelligence Review'
 doi: 'https://doi.org/10.1007/s10462-024-10780-9'
 cite: 'Saeed, Z., Aslam, F., Ghafoor, A., Umair, M., & Razzak, I. (2024). Exploring the impact of SEO-based ranking factors for voice queries through machine learning. <i>Artificial Intelligence Review, 57</i>, Article 144.'
+authors:
+  - 'Saeed, Z.'
+  - 'Aslam, F.'
+  - 'Ghafoor, A.'
+  - 'Umair, M.'
+  - 'Razzak, I.'
+description: 'The use of voice search is proliferating and expected to grow into the foreseeable future; this is why websites increasingly optimize their content…'
 ---
 
 **Citation:** Saeed, Z., Aslam, F., Ghafoor, A., Umair, M., & Razzak, I. (2024). Exploring the impact of SEO-based ranking factors for voice queries through machine learning. <i>Artificial Intelligence Review, 57</i>, Article 144.

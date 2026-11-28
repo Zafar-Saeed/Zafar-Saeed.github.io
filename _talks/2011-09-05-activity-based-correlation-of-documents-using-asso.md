@@ -8,6 +8,7 @@ venue: '7th IEEE International Conference on Emerging Technologies (ICET 2011)'
 date: 2011-09-05
 dates: '5–6 September 2011'
 location: 'Islamabad, Pakistan'
+description: 'Conference Talk by Zafar Saeed: “Activity Based Correlation of Documents using Association Rule Mining”, 7th IEEE International Conference on Emerging Technologies (ICET 2011), Islamabad, Pakistan (5–6 September 2011).'
 ---
 
 **Conference Talk** at 7th IEEE International Conference on Emerging Technologies (ICET 2011), Islamabad, Pakistan (5–6 September 2011).

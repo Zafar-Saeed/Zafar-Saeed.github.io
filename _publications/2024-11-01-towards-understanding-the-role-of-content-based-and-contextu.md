@@ -7,6 +7,16 @@ date: 2024-11-01
 venue: 'Heliyon'
 doi: 'https://doi.org/10.1016/j.heliyon.2024.e29593'
 cite: 'Hussain, K., Saeed, Z., Abbasi, R., Sindhu, M., Khattak, A., Arafat, S., Daud, A., & Mushtaq, M. (2024). Towards understanding the role of content-based and contextualized features in detecting abuse on Twitter. <i>Heliyon, 10</i>(8), Article e29593.'
+authors:
+  - 'Hussain, K.'
+  - 'Saeed, Z.'
+  - 'Abbasi, R.'
+  - 'Sindhu, M.'
+  - 'Khattak, A.'
+  - 'Arafat, S.'
+  - 'Daud, A.'
+  - 'Mushtaq, M.'
+description: 'This paper presents a novel approach for detecting abuse on Twitter. Abusive posts have become a major problem for social media platforms like Twitter. It…'
 ---
 
 **Citation:** Hussain, K., Saeed, Z., Abbasi, R., Sindhu, M., Khattak, A., Arafat, S., Daud, A., & Mushtaq, M. (2024). Towards understanding the role of content-based and contextualized features in detecting abuse on Twitter. <i>Heliyon, 10</i>(8), Article e29593.

@@ -7,6 +7,12 @@ date: 2026-12-01
 venue: 'Pattern Recognition (ICPR), Lecture Notes in Computer Science'
 doi: 'https://doi.org/10.1007/978-3-032-31673-8_42'
 cite: 'Iqbal, M. Z., Ulhaq, A., Grandhi, S., & Saeed, Z. (2026). Text conditioned implicit visual chain-of-reasoning for unsupervised 3D medical image registration. In M. De Marsico, T. K. Ho, F. Jurie, C.-L. Liu, D. Lopresti, I. Nyström, J.-M. Ogier, A. Ross, & L. Wang (Eds.), <i>Pattern Recognition</i> (Lecture Notes in Computer Science, pp. 631–644). Springer Nature Switzerland.'
+authors:
+  - 'Iqbal, M. Z.'
+  - 'Ulhaq, A.'
+  - 'Grandhi, S.'
+  - 'Saeed, Z.'
+description: 'This paper proposes a text-conditioned progressive reasoning framework for anatomically consistent 3D deformable medical image registration. Unlike…'
 ---
 
 **Citation:** Iqbal, M. Z., Ulhaq, A., Grandhi, S., & Saeed, Z. (2026). Text conditioned implicit visual chain-of-reasoning for unsupervised 3D medical image registration. In M. De Marsico, T. K. Ho, F. Jurie, C.-L. Liu, D. Lopresti, I. Nyström, J.-M. Ogier, A. Ross, & L. Wang (Eds.), <i>Pattern Recognition</i> (Lecture Notes in Computer Science, pp. 631–644). Springer Nature Switzerland.

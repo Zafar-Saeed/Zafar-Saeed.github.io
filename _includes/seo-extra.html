@@ -1,0 +1,69 @@
+{% assign seo_url = site.url | append: site.baseurl %}
+{% assign a = site.author %}
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ seo_url | append: "/" | jsonify }},
+  "name": {{ page.seo_title | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ seo_url | append: "/#person" | jsonify }},
+    "name": "Zafar Saeed",
+    "url": {{ seo_url | append: "/" | jsonify }},
+    "image": {{ "/images/" | append: a.avatar | prepend: seo_url | jsonify }},
+    "email": {{ "mailto:" | append: a.email | jsonify }},
+    "jobTitle": "Independent Researcher and Consultant",
+    "description": {{ site.description | jsonify }},
+    "address": { "@type": "PostalAddress", "addressLocality": "Bari", "addressCountry": "IT" },
+    "knowsAbout": ["Artificial Intelligence", "Machine Learning", "Data Science", "Social Computing", "Natural Language Processing", "Graph Learning", "Knowledge Graph Embedding", "Recommender Systems", "Human-Centered AI", "Event Detection", "Social Network Analysis", "Text Mining"],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Quaid-i-Azam University", "url": "https://qau.edu.pk/" },
+      { "@type": "CollegeOrUniversity", "name": "University of Technology Sydney", "url": "https://www.uts.edu.au/" },
+      { "@type": "CollegeOrUniversity", "name": "Balochistan University of Information Technology, Engineering and Management Sciences", "url": "https://www.buitms.edu.pk/" }
+    ],
+    "hasOccupation": [
+      { "@type": "Occupation", "name": "Assistant Professor (RTD-A)", "description": "Department of Computer Science, University of Bari Aldo Moro, Italy (2023–2026)" },
+      { "@type": "Occupation", "name": "Assistant Professor", "description": "Faculty of Information Technology, University of Central Punjab, Pakistan (2020–2022)" }
+    ],
+    "memberOf": { "@type": "Organization", "name": "Australian Computer Society", "url": "https://www.acs.org.au/" },
+    "sameAs": [
+      {{ a.orcid | jsonify }},
+      {{ a.googlescholar | jsonify }},
+      {{ a.scopus | jsonify }},
+      {{ a.dblp | jsonify }},
+      {{ a.researchgate | jsonify }},
+      {{ "https://www.linkedin.com/in/" | append: a.linkedin | jsonify }},
+      {{ "https://github.com/" | append: a.github | jsonify }},
+      {{ "https://x.com/" | append: a.twitter | jsonify }}
+    ]
+  }
+}
+</script>
+{% endif %}
+{% if page.collection == "publications" %}
+{% assign pyear = page.date | date: "%Y" %}
+{% assign doi_bare = page.doi | remove: "https://doi.org/" %}
+<meta name="citation_title" content="{{ page.title | escape }}">
+{% for au in page.authors %}<meta name="citation_author" content="{{ au | escape }}">
+{% endfor %}<meta name="citation_publication_date" content="{{ pyear }}">
+{% if page.category == "conference" %}<meta name="citation_conference_title" content="{{ page.venue | escape }}">{% else %}<meta name="citation_journal_title" content="{{ page.venue | escape }}">{% endif %}
+<meta name="citation_doi" content="{{ doi_bare }}">
+<meta name="citation_abstract_html_url" content="{{ page.url | prepend: seo_url }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": {{ page.title | jsonify }},
+  "name": {{ page.title | jsonify }},
+  "url": {{ page.url | prepend: seo_url | jsonify }},
+  "sameAs": {{ page.doi | jsonify }},
+  "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ doi_bare | jsonify }} },
+  "datePublished": {{ pyear | jsonify }},
+  "isPartOf": { "@type": "{% if page.category == 'conference' %}Book{% else %}Periodical{% endif %}", "name": {{ page.venue | jsonify }} },
+  "abstract": {{ page.content | split: "Abstract</h2>" | last | strip_html | strip_newlines | strip | jsonify }},
+  "author": [{% for au in page.authors %}{% if au == "Saeed, Z." %}{ "@type": "Person", "name": "Zafar Saeed", "@id": {{ seo_url | append: "/#person" | jsonify }}, "url": {{ seo_url | append: "/" | jsonify }} }{% else %}{ "@type": "Person", "name": {{ au | jsonify }} }{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+}
+</script>
+{% endif %}

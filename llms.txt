@@ -1,0 +1,51 @@
+# Zafar Saeed
+
+> Zafar Saeed is an academic and researcher in artificial intelligence, data science, social computing and natural language processing (NLP). He holds a PhD in Computer Science from Quaid-i-Azam University, Islamabad, Pakistan, including a one-year research period at the Advanced Analytics Institute, University of Technology Sydney (UTS). From February 2023 to February 2026 he was an Assistant Professor (RTD-A) at the Department of Computer Science, University of Bari Aldo Moro, Italy, within the FAIR (Future AI Research) project, Spoke 6.3 – Symbiotic AI. He is currently an Independent Researcher and Consultant based in Bari, Italy.
+
+## Key facts
+- Research areas: social computing, graph learning, recommender systems, human-centered AI, event detection on social media, knowledge graph embedding and negative sampling, opinion mining, social network analysis.
+- Over 19 peer-reviewed works in journals such as Expert Systems with Applications, World Wide Web, IEEE Computational Intelligence Magazine, Behaviour & Information Technology, Journal of Grid Computing and International Journal of Human-Computer Studies, and in CORE-ranked conferences such as PAKDD, ECIR and ICPR; cumulative impact factor 80.5.
+- About five years of full-time university teaching (bachelor, master and PhD level) in Pakistan, Australia and Italy, and about five years of software industry experience (including Acoem, Melbourne, Australia).
+- Previous positions: Assistant Professor (RTD-A), University of Bari Aldo Moro, Italy (2023–2026); Assistant Professor, University of Central Punjab, Lahore, Pakistan (2020–2022); Software Developer (Analytics), Acoem, Melbourne, Australia (2022).
+- Reviewer for Expert Systems with Applications, Geo-Spatial Information Science and Social Network Analysis and Mining.
+- Contact: zaf.saeed@outlook.com
+
+## Profiles
+- Website: https://zafar-saeed.github.io/
+- ORCID: https://orcid.org/0000-0002-1282-5478
+- Google Scholar: https://scholar.google.com/citations?user=o99g-7oAAAAJ
+- Scopus: https://www.scopus.com/authid/detail.uri?authorId=54384257200
+- DBLP: https://dblp.org/pid/125/0014.html
+- ResearchGate: https://www.researchgate.net/profile/Zafar-Saeed-2
+- LinkedIn: https://www.linkedin.com/in/zafar-saeed-53509028
+- GitHub: https://github.com/Zafar-Saeed
+
+## Pages
+- [About](https://zafar-saeed.github.io/): biography and research summary
+- [Publications](https://zafar-saeed.github.io/publications/): all papers with abstracts and DOIs
+- [Talks](https://zafar-saeed.github.io/talks/): seminars, workshops, conference talks and posters
+- [Teaching](https://zafar-saeed.github.io/teaching/): courses taught
+- [Projects & Fellowships](https://zafar-saeed.github.io/portfolio/): funded research projects and fellowships
+- [CV](https://zafar-saeed.github.io/cv/): full curriculum vitae
+
+## Journal articles
+- [Enhancing online reading experiences for scientific documents: A study on layout usability](https://zafar-saeed.github.io/publication/enhancing-online-reading-experiences-for-scientific-document) — Behaviour & Information Technology, 2026. DOI: https://doi.org/10.1080/0144929X.2026.2671392
+- [Improving perception of usability through user interface design patterns to optimize information architecture for cognitive benefits and user satisfaction in massive open online courses](https://zafar-saeed.github.io/publication/improving-perception-of-usability-through-user-interface-des) — IEEE Access, 2025. DOI: https://doi.org/10.1109/ACCESS.2025.3619384
+- [Exploring the impact of SEO-based ranking factors for voice queries through machine learning](https://zafar-saeed.github.io/publication/exploring-the-impact-of-seo-based-ranking-factors-for-voice) — Artificial Intelligence Review, 2024. DOI: https://doi.org/10.1007/s10462-024-10780-9
+- [Towards understanding the role of content-based and contextualized features in detecting abuse on Twitter](https://zafar-saeed.github.io/publication/towards-understanding-the-role-of-content-based-and-contextu) — Heliyon, 2024. DOI: https://doi.org/10.1016/j.heliyon.2024.e29593
+- [ASBiNE: Dynamic bipartite network embedding for incorporating structural and attribute information](https://zafar-saeed.github.io/publication/asbine-dynamic-bipartite-network-embedding-for-incorporating) — World Wide Web, 2023. DOI: https://doi.org/10.1007/s11280-023-01189-5
+- [Energy theft detection in smart grids with genetic algorithm-based feature selection](https://zafar-saeed.github.io/publication/energy-theft-detection-in-smart-grids-with-genetic-algorithm) — Computers, Materials & Continua, 2023. DOI: https://doi.org/10.32604/cmc.2023.033884
+- [Investigating cognitive workload in concurrent speech-based information communication](https://zafar-saeed.github.io/publication/investigating-cognitive-workload-in-concurrent-speech-based) — International Journal of Human-Computer Studies, 2022. DOI: https://doi.org/10.1016/j.ijhcs.2021.102728
+- [A novel image encryption technique based on Mobius transformation](https://zafar-saeed.github.io/publication/a-novel-image-encryption-technique-based-on-mobius-transform) — Computational Intelligence and Neuroscience, 2021. DOI: https://doi.org/10.1155/2021/1912859
+- [A dynamic three-bit image steganography algorithm for medical and e-healthcare systems](https://zafar-saeed.github.io/publication/a-dynamic-three-bit-image-steganography-algorithm-for-medica) — IEEE Access, 2020. DOI: https://doi.org/10.1109/access.2020.3028315
+- [Enhanced heartbeat graph for emerging event detection on Twitter using time series networks](https://zafar-saeed.github.io/publication/enhanced-heartbeat-graph-for-emerging-event-detection-on-twi) — Expert Systems with Applications, 2019. DOI: https://doi.org/10.1016/j.eswa.2019.06.005
+- [Event detection in Twitter stream using weighted dynamic heartbeat graph approach](https://zafar-saeed.github.io/publication/event-detection-in-twitter-stream-using-weighted-dynamic-hea) — IEEE Computational Intelligence Magazine, 2019. DOI: https://doi.org/10.1109/MCI.2019.2919395
+- [What's happening around the world? A survey and framework on event detection techniques on Twitter](https://zafar-saeed.github.io/publication/what-s-happening-around-the-world-a-survey-and-framework-on) — Journal of Grid Computing, 2019. DOI: https://doi.org/10.1007/s10723-019-09482-2
+- [TrFAST: A tool to predict signaling pathway-specific transcription factor binding sites](https://zafar-saeed.github.io/publication/trfast-a-tool-to-predict-signaling-pathway-specific-transcri) — Genomics, Proteomics & Bioinformatics, 2012. DOI: https://doi.org/10.1016/j.gpb.2012.06.007
+
+## Conference papers
+- [Text conditioned implicit visual chain-of-reasoning for unsupervised 3D medical image registration](https://zafar-saeed.github.io/publication/text-conditioned-implicit-visual-chain-of-reasoning-for-unsu) — Pattern Recognition (ICPR), Lecture Notes in Computer Science, 2026. DOI: https://doi.org/10.1007/978-3-032-31673-8_42
+- [Defining classes and semantic relationships from user scenarios through a heuristic approach](https://zafar-saeed.github.io/publication/defining-classes-and-semantic-relationships-from-user-scenar) — End-User Development (IS-EUD 2025), Lecture Notes in Computer Science, 2025. DOI: https://doi.org/10.1007/978-3-031-95452-8_21
+- [EveSense: What can you sense from Twitter?](https://zafar-saeed.github.io/publication/evesense-what-can-you-sense-from-twitter) — Advances in Information Retrieval (ECIR 2020), Lecture Notes in Computer Science, 2020. DOI: https://doi.org/10.1007/978-3-030-45442-5_64
+- [Text stream to temporal network: A dynamic heartbeat graph to detect emerging events on Twitter](https://zafar-saeed.github.io/publication/text-stream-to-temporal-network-a-dynamic-heartbeat-graph-to) — Advances in Knowledge Discovery and Data Mining (PAKDD 2018), Lecture Notes in Computer Science, 2018. DOI: https://doi.org/10.1007/978-3-319-93037-4_42
+- [Activity-based correlation of documents using association rule mining](https://zafar-saeed.github.io/publication/activity-based-correlation-of-documents-using-association-ru) — 2011 7th International Conference on Emerging Technologies (ICET), 2011. DOI: https://doi.org/10.1109/ICET.2011.6048448

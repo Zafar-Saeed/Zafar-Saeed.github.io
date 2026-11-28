@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Zafar Saeed"
 title_separator          : "-"
 name                     : &name "Zafar Saeed"
-description              : &description "Zafar Saeed – Academic and researcher in Social Computing, Machine Learning, and Text Mining"
+description              : &description "Zafar Saeed is an academic and researcher in artificial intelligence, data science, social computing and NLP, and former Assistant Professor (RTD-A) at the University of Bari, Italy."
 url                      : https://zafar-saeed.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Zafar-Saeed/zafar-saeed.github.io"
@@ -121,12 +121,12 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : &twitter
+  username               : &twitter "ZafarZoni"
 facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "zafar-saeed.jpg" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:

@@ -7,6 +7,14 @@ date: 2019-12-01
 venue: 'Expert Systems with Applications'
 doi: 'https://doi.org/10.1016/j.eswa.2019.06.005'
 cite: 'Saeed, Z., Abbasi, R. A., Razzak, I., Maqbool, O., Sadaf, A., & Xu, G. (2019). Enhanced heartbeat graph for emerging event detection on Twitter using time series networks. <i>Expert Systems with Applications, 136</i>, 115–132.'
+authors:
+  - 'Saeed, Z.'
+  - 'Abbasi, R. A.'
+  - 'Razzak, I.'
+  - 'Maqbool, O.'
+  - 'Sadaf, A.'
+  - 'Xu, G.'
+description: 'With increasing popularity of social media, Twitter has become one of the leading platforms to report events in real-time. Detecting events from Twitter…'
 ---
 
 **Citation:** Saeed, Z., Abbasi, R. A., Razzak, I., Maqbool, O., Sadaf, A., & Xu, G. (2019). Enhanced heartbeat graph for emerging event detection on Twitter using time series networks. <i>Expert Systems with Applications, 136</i>, 115–132.

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /files/paper1.pdf
+Disallow: /files/paper2.pdf
+Disallow: /files/paper3.pdf
+
+Sitemap: https://zafar-saeed.github.io/sitemap.xml

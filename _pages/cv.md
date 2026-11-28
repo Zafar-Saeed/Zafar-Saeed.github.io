@@ -5,6 +5,7 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+description: 'Curriculum vitae of Zafar Saeed: education, academic and industry positions, thesis supervision, grants, awards, professional service and skills.'
 ---
 
 {% include base_path %}
