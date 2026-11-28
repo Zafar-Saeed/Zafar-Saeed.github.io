@@ -8,7 +8,6 @@ redirect_from:
 ---
 
 <div class="zs-hero">
-  <p class="zs-eyebrow">Academic · Researcher · Engineer</p>
   <h1>Zafar Saeed</h1>
   <p class="zs-tagline">Researcher in Artificial Intelligence, Data Science, Social Computing and Natural Language Processing.</p>
   <div class="zs-chips"><span>Social Computing</span><span>Graph Learning</span><span>Recommender Systems</span><span>Human-Centered AI</span><span>NLP</span></div>
@@ -16,12 +15,6 @@ redirect_from:
     <a href="/publications/">Publications</a>
     <a href="/cv/">View CV</a>
     <a class="zs-ghost" href="mailto:zaf.saeed@outlook.com">Get in touch</a>
-  </div>
-  <div class="zs-stats">
-    <div><strong>19+</strong><small>peer-reviewed works</small></div>
-    <div><strong>80.5</strong><small>cumulative impact factor</small></div>
-    <div><strong>~5 yrs</strong><small>full-time teaching</small></div>
-    <div><strong>3</strong><small>countries: PK · AU · IT</small></div>
   </div>
 </div>
 
