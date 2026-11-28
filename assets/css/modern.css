@@ -379,3 +379,20 @@ a:visited { color: var(--zs-primary); }
 .author__urls { overflow: hidden; }
 .zs-actions a, .page__content .zs-actions a { text-decoration: none !important; }
 .zs-hero .zs-actions:last-child { margin-bottom: .3em; }
+
+/* ---------- Publication pages ---------- */
+.pub-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8em 1.2em; margin: 1em 0 1.4em; }
+.pub-actions .page__taxonomy { margin: 0; font-size: .85em; color: var(--zs-muted); }
+.pub-actions .page__taxonomy-item {
+  display: inline-block; margin-left: .3em; padding: .15em .75em; border-radius: 999px;
+  background: #e3f1e8; border: 1px solid #b5d9c2 !important; color: var(--zs-primary) !important;
+  text-transform: capitalize; font-weight: 600; text-decoration: none;
+}
+.pub-figure { text-align: center; margin: 1.6em 0 .5em; }
+.pub-figure img {
+  height: 320px; width: auto; max-width: 100%; object-fit: contain;
+  display: block; margin: 0 auto;
+  border-radius: 12px; border: 1px solid var(--zs-border); background: #fff;
+  box-shadow: var(--zs-shadow);
+}
+@media (max-width: 40em) { .pub-figure img { height: 220px; } }
