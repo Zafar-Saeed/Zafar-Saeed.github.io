@@ -390,9 +390,9 @@ a:visited { color: var(--zs-primary); }
 }
 .pub-figure { text-align: center; margin: 1.6em 0 .5em; }
 .pub-figure img {
-  height: 320px; width: auto; max-width: 100%; object-fit: contain;
+  width: 100%; height: auto; max-width: 100%;
   display: block; margin: 0 auto;
   border-radius: 12px; border: 1px solid var(--zs-border); background: #fff;
   box-shadow: var(--zs-shadow);
 }
-@media (max-width: 40em) { .pub-figure img { height: 220px; } }
+
